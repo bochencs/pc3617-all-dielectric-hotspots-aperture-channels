@@ -1,0 +1,18 @@
+=== Lean 4.35.0 (-DwarningAsError=true) on PC3617.lean ===
+'ApertureChannels.radial_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ApertureChannels.radial_current' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ApertureChannels.coherent_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ApertureChannels.tangential_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ApertureChannels.divergence_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ApertureChannels.quarter_stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ApertureChannels.outgoing_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ApertureChannels.barrier_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ApertureChannels.received_to_passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DielectricModes.splitGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DielectricModes.localInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DielectricModes.terminalSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DielectricModes.transferBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python offline verifier (python3 -I -B verify_pc3617.py) ===
+PASS channels: 900 complex jets, 60 sector sizes, 5 symbolic tails, 2400 layer states, 300 loads, 60 Hankel polynomials and negative controls
+Modal checks passed: shell and peak polynomials, 1024 cutoff chains, 288 pole expansions and negative controls.
